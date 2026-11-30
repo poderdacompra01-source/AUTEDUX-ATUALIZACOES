@@ -1,6 +1,7 @@
+
 {
-  "version": "1.0.6",
-  "installer_url": "https://github.com/poderdacompra01-source/AUTEDUX-ATUALIZACOES/releases/download/v1.0.6/Instalar_AUTEDUX_Professor_v1_0_6.exe",
-  "sha256": "75e34a88e5b1476d8cdfb4824bf9b37177cbdad6a2c6ba35c3770ef1530a0d8b",
-  "notes": "## Novidades da Versão 1.0.6 — AUTEDUX Professor\n\nA nova versão do **AUTEDUX Professor V1.0.6** traz melhorias na organização pedagógica e na atualização dos conteúdos, proporcionando mais praticidade, segurança e eficiência ao trabalho dos professores.\n\n**Principais novidades:**\n\n- **Atualização automática da biblioteca pedagógica:** novos planejamentos e registros de aulas são recebidos diretamente pela nuvem, sem necessidade de reinstalar o programa.\n- **Gerar Aula:** ferramenta para organizar e gerar registros de aulas de acordo com a turma, disciplina e bimestre.\n- **Melhorias nas turmas multisseriadas:** utilização de documentos específicos para turmas do 6º ao 7º e do 8º ao 9º ano.\n- **Biblioteca pedagógica atualizada:** suporte à disponibilização de correções nos conteúdos e habilidades da BNCC.\n- **Melhor organização dos registros:** interface aprimorada para facilitar a visualização e o gerenciamento dos planos de aula.\n- **Maior estabilidade:** preservação das funcionalidades de conexão e mapeamento do SIPAE, importação e exportação Word e registro individual ou em lote.\n\n**Importante:** as atualizações da biblioteca pedagógica são destinadas às próximas gerações de aulas, preservando os registros já existentes.\n\n**AUTEDUX — Tecnologia a serviço da educação.**"
+  "version": "1.0.7",
+  "installer_url": "https://github.com/poderdacompra01-source/AUTEDUX-ATUALIZACOES/releases/download/v1.0.7/Instalar_AUTEDUX_Professor_v1_0_7.exe",
+  "sha256": "51b1781c2492bf4579bf163cd4266a298dea84b22937f50261f880559b482212",
+  "notes": "AUTEDUX Professor V1.0.7 — Mais segurança para seus materiais pedagógicos. A biblioteca oficial agora conta com arquivos criptografados e protegidos no computador. As ferramentas de geração de aulas, planejamento e registro no SIPAE continuam disponíveis, preservando os dados existentes."
 }
