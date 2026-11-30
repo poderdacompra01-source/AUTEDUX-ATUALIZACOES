@@ -1,6 +1,7 @@
+
 {
-  "version": "1.0.5",
-  "installer_url": "https://github.com/poderdacompra01-source/AUTEDUX-ATUALIZACOES/releases/download/v1.0.5/Instalar_AUTEDUX_Professor_v1_0_5.exe",
-  "sha256": "f97118aa53aecf9f71004dfb47495e781b0c1ca6d49de3007e742dc2241b6642",
-  "notes": "**AUTEDUX PROFESSOR V1.0.5 — NOVIDADES**\n\nEsta atualização traz melhorias no sistema de acesso, autenticação e segurança do AUTEDUX Professor.\n\n**O que há de novo:**\n\n- Aprimoramento do sistema de autenticação.\n- Integração de acesso especial autorizado, sem interferir nas contas dos professores.\n- Melhorias no gerenciamento e encerramento de sessões.\n- Preservação das regras de licenciamento e avaliação gratuita de 7 dias.\n- Manutenção da compatibilidade com o sistema de atualizações.\n\n**Funcionalidades preservadas:**\n\nContinuam disponíveis o Registro de Aulas, Planejamento da Turma, importação de arquivos Word, conexão e mapeamento do SIPAE e pagamento de assinaturas via Pix.\n\n**AUTEDUX Professor — Tecnologia a serviço da educação.**"
+  "version": "1.0.7",
+  "installer_url": "https://github.com/poderdacompra01-source/AUTEDUX-ATUALIZACOES/releases/download/v1.0.7/Instalar_AUTEDUX_Professor_V1_0_7.exe",
+  "sha256": "3d87b7e96afe261e675e74abb97fb4b6fa723e83153e6621064c1b59e17a23b3",
+  "notes": "AUTEDUX Professor V1.0.7 — Atualização de segurança e melhorias. A biblioteca pedagógica agora possui arquivos criptografados e protegidos no computador. Correção da versão exibida na tela de login. Seus planos, registros e demais funcionalidades continuam preservados."
 }
